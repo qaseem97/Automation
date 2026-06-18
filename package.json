@@ -1,0 +1,24 @@
+{
+  "name": "apollo-green-qa-selenium-automation",
+  "version": "1.0.0",
+  "description": "Selenium WebDriver QA Test Automation Suite for practicesoftwaretesting.com",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha tests/automated_tests.spec.js --timeout 30000"
+  },
+  "keywords": [
+    "selenium",
+    "webdriver",
+    "automation",
+    "qa",
+    "testing",
+    "mocha"
+  ],
+  "author": "Qaseem",
+  "license": "ISC",
+  "dependencies": {
+    "chai": "^4.3.7",
+    "mocha": "^10.2.0",
+    "selenium-webdriver": "^4.15.0"
+  }
+}

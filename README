@@ -1,0 +1,10 @@
+This repository contains the automated test suite for `practicesoftwaretesting.com`, covering registration validation, user authentication, and category filtering.
+
+# Prerequisites
+- you need to install Node.js install the latest LTS version from [nodejs.org](https://nodejs.org)
+- Google Chrome: Ensure the latest version of Chrome is installed.
+
+# Setup Instructions
+1. Clone/Download the repository to your local machine.
+2. Open your terminal or command prompt inside the project folder.
+3. Install dependencies: npm install
